@@ -2,13 +2,13 @@
 
 锦禾是一款 Android 文件管理工具，将压缩解压、文件预览和常用格式转换放在同一个应用里，适合在手机和平板上整理文件、查看内容和保存副本。
 
-## 最新版本：v3.44
+## 最新发布版本 v3.81
 
-[下载 APK](https://github.com/dongjinhe18-cyber/jinhe-android/releases/download/v3.44/Jinhe-v3.44.apk) · [下载源码](https://github.com/dongjinhe18-cyber/jinhe-android/releases/download/v3.44/Jinhe-v3.44-source.zip) · [完整更新说明](https://github.com/dongjinhe18-cyber/jinhe-android/releases/tag/v3.44)
+[下载 APK](https://github.com/dongjinhe18-cyber/jinhe-android/releases/download/v3.81/Jinhe-v3.81.apk) · [发布说明](https://github.com/dongjinhe18-cyber/jinhe-android/releases/tag/v3.81) · [APK 校验值](https://github.com/dongjinhe18-cyber/jinhe-android/releases/download/v3.81/SHA256SUMS.txt)
 
-- 支持跟随系统及 20 种界面语言，完善 PDF 阅读与格式转换翻译。
-- 修复 Android 系统应用语言同步，以及切换语言后部分标签未更新的问题。
-- 重做设置页，优化大字体、深浅主题与阿拉伯语布局。
+v3.81 于 2026 年 11 月 17 日发布。平板右侧预览栏可拖动调宽，失败的解压任务可从结果页或任务中心重试，并修复了切换目录后多选与筛选状态残留的问题。
+
+v3.81 提供 APK 和校验清单。最新的 App 源码快照为 [v3.68.1](https://github.com/dongjinhe18-cyber/jinhe-android/releases/download/v3.68.1/Jinhe-v3.68.1-source.zip)。
 
 ## 主要功能
 
@@ -35,19 +35,24 @@
 
 ## 下载与源码
 
-Android 文件管理与压缩解压应用。此处提供 39 个版本的 APK 和 40 份源码快照。
+此处提供 44 个版本的 APK 和 44 份源码快照。
 
-[打开其他版本下载页](https://github.com/dongjinhe18-cyber/jinhe-android/releases/tag/versions-2026-10-21)
+[查看 GitHub Releases](https://github.com/dongjinhe18-cyber/jinhe-android/releases) · [版本索引](versions.json) · [SHA-256 校验清单](SHA256SUMS.txt)
 
 请使用下表中的 `Jinhe-v版本-source.zip` 下载各版源码。GitHub 自动生成的 Source code 压缩包对应本仓库的版本索引。
 
 | 版本 | APK | 源码快照 |
 |---|---|---|
+| v3.81 | [下载 APK](https://github.com/dongjinhe18-cyber/jinhe-android/releases/download/v3.81/Jinhe-v3.81.apk) | 未提供 |
+| v3.68.1 | [下载 APK](https://github.com/dongjinhe18-cyber/jinhe-android/releases/download/v3.68.1/Jinhe-v3.68.1.apk) | [下载源码](https://github.com/dongjinhe18-cyber/jinhe-android/releases/download/v3.68.1/Jinhe-v3.68.1-source.zip) |
+| v3.68 | [下载 APK](https://github.com/dongjinhe18-cyber/jinhe-android/releases/download/v3.68/Jinhe-v3.68.apk) | [下载源码](https://github.com/dongjinhe18-cyber/jinhe-android/releases/download/v3.68/Jinhe-v3.68-source.zip) |
+| v3.67 | [下载 APK](https://github.com/dongjinhe18-cyber/jinhe-android/releases/download/v3.67/Jinhe-v3.67.apk) | [下载源码](https://github.com/dongjinhe18-cyber/jinhe-android/releases/download/v3.67/Jinhe-v3.67-source.zip) |
+| v3.54.2 | [下载 APK](https://github.com/dongjinhe18-cyber/jinhe-android/releases/download/v3.54.2/Jinhe-v3.54.2.apk) | [下载源码](https://github.com/dongjinhe18-cyber/jinhe-android/releases/download/v3.54.2/Jinhe-v3.54.2-source.zip) |
 | v3.44 | [下载 APK](https://github.com/dongjinhe18-cyber/jinhe-android/releases/download/v3.44/Jinhe-v3.44.apk) | [下载源码](https://github.com/dongjinhe18-cyber/jinhe-android/releases/download/v3.44/Jinhe-v3.44-source.zip) |
 | v3.41 | [下载 APK](https://github.com/dongjinhe18-cyber/jinhe-android/releases/download/v3.41/Jinhe-v3.41.apk) | [下载源码](https://github.com/dongjinhe18-cyber/jinhe-android/releases/download/v3.41/Jinhe-v3.41-source.zip) |
 | v3.40.1 | [下载 APK](https://github.com/dongjinhe18-cyber/jinhe-android/releases/download/v3.40.1/Jinhe-v3.40.1.apk) | [下载源码](https://github.com/dongjinhe18-cyber/jinhe-android/releases/download/v3.40.1/Jinhe-v3.40.1-source.zip) |
 | v3.40 | [下载 APK](https://github.com/dongjinhe18-cyber/jinhe-android/releases/download/v3.40/Jinhe-v3.40.apk) | [下载源码](https://github.com/dongjinhe18-cyber/jinhe-android/releases/download/v3.40/Jinhe-v3.40-source.zip) |
-| v1.6 | 提供源码 | [下载源码](https://github.com/dongjinhe18-cyber/jinhe-android/releases/download/versions-2026-10-21/Jinhe-v1.6-source.zip) |
+| v1.6 | 未提供 | [下载源码](https://github.com/dongjinhe18-cyber/jinhe-android/releases/download/versions-2026-10-21/Jinhe-v1.6-source.zip) |
 | v3.14 | [下载 APK](https://github.com/dongjinhe18-cyber/jinhe-android/releases/download/versions-2026-10-21/Jinhe-v3.14.apk) | [下载源码](https://github.com/dongjinhe18-cyber/jinhe-android/releases/download/versions-2026-10-21/Jinhe-v3.14-source.zip) |
 | v3.14.1 | [下载 APK](https://github.com/dongjinhe18-cyber/jinhe-android/releases/download/versions-2026-10-21/Jinhe-v3.14.1.apk) | [下载源码](https://github.com/dongjinhe18-cyber/jinhe-android/releases/download/versions-2026-10-21/Jinhe-v3.14.1-source.zip) |
 | v3.15 | [下载 APK](https://github.com/dongjinhe18-cyber/jinhe-android/releases/download/versions-2026-10-21/Jinhe-v3.15.apk) | [下载源码](https://github.com/dongjinhe18-cyber/jinhe-android/releases/download/versions-2026-10-21/Jinhe-v3.15-source.zip) |

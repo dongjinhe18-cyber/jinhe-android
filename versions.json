@@ -3,6 +3,59 @@
   "archive_tag": "versions-2026-10-21",
   "versions": [
     {
+      "version": "3.81",
+      "version_code": 112,
+      "release_tag": "v3.81",
+      "apk": "Jinhe-v3.81.apk",
+      "apk_sha256": "c1061fda05cc2f6ca3b1bf0c6234bfb1a831a686593c5c62dd76e3155565f22c",
+      "source": null,
+      "published_at": "2026-11-17T12:35:16Z"
+    },
+    {
+      "version": "3.68.1",
+      "version_code": 99,
+      "release_tag": "v3.68.1",
+      "apk": "Jinhe-v3.68.1.apk",
+      "apk_sha256": "c06e435d549341d9fca8cedeaffee8011054aeeacd22b8f04fb32e5fddb7ef88",
+      "source": "Jinhe-v3.68.1-source.zip",
+      "source_sha256": "29579a98cb84229c536b24032d9f6c5f8537ab85406973b60a2672fc59c7b7ca",
+      "source_files": 481,
+      "published_at": "2026-11-03T14:59:24Z"
+    },
+    {
+      "version": "3.68",
+      "version_code": 98,
+      "release_tag": "v3.68",
+      "apk": "Jinhe-v3.68.apk",
+      "apk_sha256": "e3cc4eb1895dd604958eb02b1cd399cde7e7bb4fd09e9a0e0c83c39f97a8e007",
+      "source": "Jinhe-v3.68-source.zip",
+      "source_sha256": "01cecb785ec1c79679ecabf6fec0ed04287c5c7f5a1d31cdcda6408fe9ef2cb0",
+      "source_files": 481,
+      "published_at": "2026-10-31T11:37:33Z"
+    },
+    {
+      "version": "3.67",
+      "version_code": 97,
+      "release_tag": "v3.67",
+      "apk": "Jinhe-v3.67.apk",
+      "apk_sha256": "0e99f9c6b01f7edae5d55c99656ea215eefc88caf424ef69977d7f7d464997ac",
+      "source": "Jinhe-v3.67-source.zip",
+      "source_sha256": "41f3c18461c2dc3247d70db644ff9585fa9d0a3dbdef69ef335b37c239260a6a",
+      "source_files": 478,
+      "published_at": "2026-10-31T03:12:24Z"
+    },
+    {
+      "version": "3.54.2",
+      "version_code": 84,
+      "release_tag": "v3.54.2",
+      "apk": "Jinhe-v3.54.2.apk",
+      "apk_sha256": "53ae56f07ecee852a97c0ec3cad5d684a801669d724c278b1170031f19fa091a",
+      "source": "Jinhe-v3.54.2-source.zip",
+      "source_sha256": "3481e18bf8596e8f9f54c2513488d1e128d9317a6d7dbb79f50411cf925aa7c0",
+      "source_files": 460,
+      "published_at": "2026-10-27T07:43:21Z"
+    },
+    {
       "version": "3.44",
       "version_code": 72,
       "release_tag": "v3.44",
@@ -366,6 +419,8 @@
     }
   ],
   "source_notes": "Privacy-cleaned source snapshots; not rebuilt or claimed bit-reproducible.",
-  "latest_version": "3.44",
-  "latest_tag": "v3.44"
+  "latest_version": "3.81",
+  "latest_tag": "v3.81",
+  "latest_source_version": "3.68.1",
+  "latest_source_tag": "v3.68.1"
 }
